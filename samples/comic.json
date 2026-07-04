@@ -1,0 +1,66 @@
+{
+  "title": "Signal in the Rain",
+  "width": 1600,
+  "height": 2560,
+  "pages": [
+    {
+      "number": 1,
+      "layout": "splash",
+      "background": "#15202b",
+      "panels": [
+        {
+          "background": "#243447",
+          "image": "assets/signal-tower.png",
+          "caption": "The city kept secrets in every reflection.",
+          "dialogue": "Tonight, one of them answers back.",
+          "speaker": "Mara",
+          "bubble": "shout"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "layout": "three-strip",
+      "background": "#111111",
+      "panels": [
+        {
+          "background": "#293241",
+          "caption": "Mara reached the transmitter before dawn."
+        },
+        {
+          "background": "#3d5a80",
+          "dialogue": "If you're real, blink twice.",
+          "speaker": "Mara"
+        },
+        {
+          "background": "#ee6c4d",
+          "dialogue": "I have been blinking for years.",
+          "speaker": "Unknown",
+          "bubble": "rect"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "layout": "wide-then-two",
+      "background": "#0b0c10",
+      "panels": [
+        {
+          "background": "#1f2833",
+          "caption": "The antenna turned toward her like a waking animal."
+        },
+        {
+          "background": "#45a29e",
+          "dialogue": "Mara. Step away.",
+          "speaker": "Unknown",
+          "bubble": "rect"
+        },
+        {
+          "background": "#c5c6c7",
+          "dialogue": "You know my name?",
+          "speaker": "Mara"
+        }
+      ]
+    }
+  ]
+}

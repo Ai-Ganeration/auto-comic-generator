@@ -1,0 +1,18 @@
+[project]
+name = "auto-comic-generator"
+version = "0.1.0"
+description = "A modular comic compiler: structured comic JSON in, reviewable pages/PDF/EPUB out."
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
